@@ -1,0 +1,225 @@
+{
+  "orders": [
+    {
+      "id": "5MPKBN",
+      "userId": "bn7vkfkis",
+      "userName": "Ruhan T",
+      "items": [
+        {
+          "id": "1",
+          "name": "Spicy Chicken Burger",
+          "description": "Crispy chicken patty with spicy sauce and fresh lettuce",
+          "price": 120,
+          "category": "Snacks",
+          "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=500&q=60",
+          "stock": 48,
+          "isAvailable": true,
+          "allowPreOrder": false,
+          "quantity": 1
+        }
+      ],
+      "totalAmount": 120,
+      "status": "Preparing",
+      "createdAt": "2026-01-18T13:31:28.949Z",
+      "token": "3817",
+      "assignedToStaffId": 3
+    },
+    {
+      "id": "SR53PM",
+      "userId": "bn7vkfkis",
+      "userName": "Ruhan T",
+      "items": [
+        {
+          "id": "2",
+          "name": "Veg Loaded Pizza",
+          "description": "Farm fresh veggies with mozzarella on a thin crust",
+          "price": 150,
+          "category": "Meals",
+          "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=500&q=60",
+          "stock": 18,
+          "isAvailable": true,
+          "allowPreOrder": false,
+          "quantity": 1
+        }
+      ],
+      "totalAmount": 150,
+      "status": "Preparing",
+      "createdAt": "2026-01-18T13:29:58.579Z",
+      "token": "7587",
+      "assignedToStaffId": 2
+    },
+    {
+      "id": "LVC3ZV",
+      "userId": "bn7vkfkis",
+      "userName": "Ruhan T",
+      "items": [
+        {
+          "id": "2",
+          "name": "Veg Loaded Pizza",
+          "description": "Farm fresh veggies with mozzarella on a thin crust",
+          "price": 150,
+          "category": "Meals",
+          "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=500&q=60",
+          "stock": 19,
+          "isAvailable": true,
+          "allowPreOrder": false,
+          "quantity": 1
+        },
+        {
+          "id": "1",
+          "name": "Spicy Chicken Burger",
+          "description": "Crispy chicken patty with spicy sauce and fresh lettuce",
+          "price": 120,
+          "category": "Snacks",
+          "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=500&q=60",
+          "stock": 49,
+          "isAvailable": true,
+          "allowPreOrder": false,
+          "quantity": 1
+        }
+      ],
+      "totalAmount": 270,
+      "status": "Completed",
+      "createdAt": "2026-01-18T13:20:09.658Z",
+      "token": "2434",
+      "assignedToStaffId": 1
+    },
+    {
+      "id": "833ZHT",
+      "userId": "qpn8souos",
+      "userName": "qwe",
+      "items": [
+        {
+          "id": "2",
+          "name": "Veg Loaded Pizza",
+          "description": "Farm fresh veggies with mozzarella on a thin crust",
+          "price": 150,
+          "category": "Meals",
+          "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=500&q=60",
+          "stock": 20,
+          "isAvailable": true,
+          "allowPreOrder": false,
+          "quantity": 1
+        },
+        {
+          "id": "1",
+          "name": "Spicy Chicken Burger",
+          "description": "Crispy chicken patty with spicy sauce and fresh lettuce",
+          "price": 120,
+          "category": "Snacks",
+          "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=500&q=60",
+          "stock": 50,
+          "isAvailable": true,
+          "allowPreOrder": false,
+          "quantity": 1
+        }
+      ],
+      "totalAmount": 270,
+      "status": "Completed",
+      "createdAt": "2026-01-18T12:43:55.056Z",
+      "token": "8309"
+    }
+  ],
+  "menu": [
+    {
+      "id": "1",
+      "name": "Spicy Chicken Burger",
+      "description": "Crispy chicken patty with spicy sauce and fresh lettuce",
+      "price": 120,
+      "category": "Snacks",
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=500&q=60",
+      "stock": 47,
+      "isAvailable": true,
+      "allowPreOrder": false
+    },
+    {
+      "id": "2",
+      "name": "Veg Loaded Pizza",
+      "description": "Farm fresh veggies with mozzarella on a thin crust",
+      "price": 150,
+      "category": "Meals",
+      "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=500&q=60",
+      "stock": 17,
+      "isAvailable": true,
+      "allowPreOrder": false
+    },
+    {
+      "id": "3",
+      "name": "Hyderabadi Chicken Biryani",
+      "description": "Authentic spice blend with long grain basmati rice, served with raita",
+      "price": 200,
+      "category": "Specials",
+      "image": "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=500&q=60",
+      "stock": 15,
+      "isAvailable": true,
+      "allowPreOrder": true
+    },
+    {
+      "id": "4",
+      "name": "Cold Coffee",
+      "description": "Creamy cold coffee with chocolate syrup and ice cream",
+      "price": 60,
+      "category": "Beverages",
+      "image": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=500&q=60",
+      "stock": 100,
+      "isAvailable": true,
+      "allowPreOrder": false
+    },
+    {
+      "id": "5",
+      "name": "Mango Lassi",
+      "description": "Refreshing yogurt drink with mango pulp",
+      "price": 50,
+      "category": "Beverages",
+      "image": "https://images.unsplash.com/photo-1543773495-2cd9246669c1?auto=format&fit=crop&w=500&q=60",
+      "stock": 30,
+      "isAvailable": true,
+      "allowPreOrder": false
+    },
+    {
+      "id": "6",
+      "name": "Samosa Plate (2pcs)",
+      "description": "Fried pastry with spiced potato filling",
+      "price": 40,
+      "category": "Snacks",
+      "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=500&q=60",
+      "stock": 60,
+      "isAvailable": true,
+      "allowPreOrder": false
+    }
+  ],
+  "users": [
+    {
+      "id": "staff1",
+      "name": "Staff A (Counter 1)",
+      "email": "staff1@kitchen.com",
+      "password": "123",
+      "role": "admin",
+      "staffId": 1
+    },
+    {
+      "id": "staff2",
+      "name": "Staff B (Counter 2)",
+      "email": "staff2@kitchen.com",
+      "password": "123",
+      "role": "admin",
+      "staffId": 2
+    },
+    {
+      "id": "staff3",
+      "name": "Staff C (Counter 3)",
+      "email": "staff3@kitchen.com",
+      "password": "123",
+      "role": "admin",
+      "staffId": 3
+    },
+    {
+      "id": "bn7vkfkis",
+      "name": "Ruhan T",
+      "email": "ch.sc.u4cse24240@ch.students.amrita.edu",
+      "password": "Ruhan",
+      "role": "student"
+    }
+  ],
+  "orderCount": 3
+}
